@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 
   variant?:
-    | 'default'
+    | 'default' 
 
     | 'primary'
     | 'secondary'
@@ -16,10 +16,11 @@ interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
   children: React.ReactNode;
 }
 const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
-  (
+  ( 
     { className, variant = 'default', size = 'md', children, ...props },
     ref,
   ) => {
+
     const baseStyles =
       'inline-flex items-center font-medium rounded-full transition-colors';
     const variants = {
@@ -41,7 +42,7 @@ const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
       sm: 'px-2 py-0.5 text-xs',
       md: 'px-3 py-1 text-sm',
       lg: 'px-4 py-2 text-base',
-    };
+    }; 
 
     return ( 
       <span
@@ -51,7 +52,7 @@ const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
       >
 
         {children}
-      </span> 
+      </span>
     );
   },
 );
@@ -59,3 +60,4 @@ const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
 Badge.displayName = 'Badge'; 
 
 export { Badge };
+
