@@ -76,7 +76,7 @@ export default function Contact() {
           className='mb-14'
         >
           <p className='text-sm font-mono text-indigo-600 dark:text-indigo-400 mb-2 tracking-wide'>
-            05 — Contact
+            05 — Contact 
           </p> 
           <h2 className='text-4xl font-bold text-slate-900 dark:text-white tracking-tight mb-3'>
             Let&apos;s work together
@@ -129,7 +129,7 @@ export default function Contact() {
                     {...register('email', {
                       required: 'Email is required',
                       pattern: {
-                        value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
+                        value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i, 
                         message: 'Invalid email address',
                       },
                     })}
@@ -252,7 +252,8 @@ export default function Contact() {
                     Location
                   </p>
                   <p className='text-sm text-slate-700 dark:text-slate-300'>
-                    {contactInfo.location}
+
+                    {contactInfo.location} 
                   </p>
                 </div>
               </div>
@@ -307,4 +308,3 @@ export default function Contact() {
     </section>
   );
 }
-
