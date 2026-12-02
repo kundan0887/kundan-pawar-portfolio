@@ -4,6 +4,7 @@ export interface PersonalInfo {
   experience: string;
   location: string;
   bio: string;
+
   email: string;
   linkedin: string;
   github: string;
@@ -17,6 +18,7 @@ export interface Skill {
 
 export interface Experience {
   company: string;
+
   role: string;
   duration: string;
   achievements: string[];
@@ -28,7 +30,7 @@ export interface Project {
   description: string;
   technologies: string[];
   github?: string;
-  demo?: string;
+  demo?: string; 
   image?: string;
 }
 
@@ -46,4 +48,3 @@ export interface SocialLink {
   url: string;
   icon: string;
 }
-
