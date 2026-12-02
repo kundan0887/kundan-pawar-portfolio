@@ -17,7 +17,7 @@ const stats = [
 ]; 
 
 export default function Hero({ onScrollToSection, resumeUrl }: HeroProps) {
-  return (
+  return ( 
     <section
       id='home'
       className='relative min-h-screen flex items-center overflow-hidden bg-white dark:bg-slate-950'
@@ -54,7 +54,7 @@ export default function Hero({ onScrollToSection, resumeUrl }: HeroProps) {
               </span>
             </div>
 
-            <h1 className='text-5xl lg:text-6xl xl:text-7xl font-bold text-slate-900 dark:text-white leading-[1.08] tracking-tight mb-5'>
+            <h1 className='text-5xl lg:text-6xl xl:text-7xl font-bold text-slate-900 dark:text-white leading-[1.08] tracking-tight mb-5'> 
               Hi, I&apos;m{' '}
               <span className='text-indigo-600 dark:text-indigo-400'>
                 {personalInfo.name.split(' ')[0]}
@@ -145,3 +145,4 @@ export default function Hero({ onScrollToSection, resumeUrl }: HeroProps) {
 
   );
 }
+
