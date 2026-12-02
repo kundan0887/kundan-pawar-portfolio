@@ -6,6 +6,7 @@ import { experience } from '@/lib/data';
 export default function Experience() {
   return (
     <section id='experience' className='py-24 bg-white dark:bg-slate-950'>
+
       <div className='container mx-auto px-8 max-w-6xl'>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -15,6 +16,7 @@ export default function Experience() {
           className='mb-14'
         >
           <p className='text-sm font-mono text-indigo-600 dark:text-indigo-400 mb-2 tracking-wide'>
+
             02 — Experience
           </p>
           <h2 className='text-4xl font-bold text-slate-900 dark:text-white tracking-tight'>
@@ -121,3 +123,4 @@ export default function Experience() {
     </section>
   );
 }
+
