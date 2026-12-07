@@ -1,5 +1,6 @@
 import {
   Body,
+
   Container,
   Head,
   Heading,
@@ -7,13 +8,13 @@ import {
   Html,
   Preview,
   Section,
-  Text,
+  Text, 
   Tailwind,
 } from '@react-email/components';
 
 interface ContactEmailProps {
   name: string;
-  email: string;
+  email: string; 
   message: string;
 }
 
@@ -24,7 +25,7 @@ const ContactEmail = ({ name, email, message }: ContactEmailProps) => (
     <Preview>New Message from Your Portfolio Site</Preview>
     <Tailwind>
       <Body className='bg-gray-100 font-sans'>
-        <Container className='bg-white border border-gray-200 rounded-lg shadow-sm mx-auto my-10 p-10 w-[600px]'>
+        <Container className='bg-white border border-gray-200 rounded-lg shadow-sm mx-auto my-10 p-10 w-[600px]'> 
           <Heading className='text-2xl font-bold text-gray-800 text-center'>
             New Contact Form Submission
           </Heading>
@@ -38,7 +39,7 @@ const ContactEmail = ({ name, email, message }: ContactEmailProps) => (
             </Text>
             <Text className='text-gray-700'>
               <strong>Name:</strong> {name}
-            </Text>
+            </Text> 
             <Text className='text-gray-700'>
               <strong>Email:</strong>{' '}
               <a href={`mailto:${email}`} className='text-blue-600 underline'>
@@ -64,4 +65,3 @@ const ContactEmail = ({ name, email, message }: ContactEmailProps) => (
 );
 
 export default ContactEmail;
-
