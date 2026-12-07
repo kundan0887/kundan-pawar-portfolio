@@ -193,6 +193,7 @@ export default function Contact() {
                   animate={{ opacity: 1, y: 0 }}
                   className='flex items-center gap-2.5 p-3.5 bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/50 rounded-lg'
                 >
+
                   <CheckCircle className='w-4 h-4 text-emerald-600 dark:text-emerald-400 flex-shrink-0' />
                   <span className='text-sm text-emerald-800 dark:text-emerald-200'>
                     Message sent! I&apos;ll be in touch soon.
@@ -308,3 +309,4 @@ export default function Contact() {
     </section>
   );
 }
+
