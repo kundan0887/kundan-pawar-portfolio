@@ -83,6 +83,7 @@ export function usePerformance() {
       loadTime:
         navigationEntry?.loadEventEnd - navigationEntry?.loadEventStart || 0,
       domContentLoaded:
+
         navigationEntry?.domContentLoadedEventEnd -
           navigationEntry?.domContentLoadedEventStart || 0,
       firstPaint: fpEntry?.startTime || 0,
