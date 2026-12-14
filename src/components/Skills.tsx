@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion } from 'framer-motion'; 
 import { skills } from '@/lib/data';
 
 const categoryEmoji: Record<string, string> = {
@@ -57,6 +57,7 @@ export default function Skills() {
                   >
                     {item}
                   </span>
+
                 ))}
               </div>
             </motion.div>
@@ -64,7 +65,7 @@ export default function Skills() {
         </div>
 
         {/* Bottom summary strip */}
-        <motion.div
+        <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -94,7 +95,7 @@ export default function Skills() {
           </div>
         </motion.div>
       </div>
+
     </section>
   );
 }
-
