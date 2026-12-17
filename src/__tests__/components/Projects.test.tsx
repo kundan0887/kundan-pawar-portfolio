@@ -170,6 +170,7 @@ describe('Projects Component', () => {
 
       // Should show API Service project
       expect(screen.getByText('API Service')).toBeInTheDocument();
+
     });
 
     it('clears search when input is cleared', async () => {
@@ -311,6 +312,7 @@ describe('Projects Component', () => {
 
   describe('Responsive Grid Layout', () => {
     it('has responsive grid classes', () => {
+
       const { container } = render(<Projects />);
 
       const gridContainer = container.querySelector('.grid');
@@ -384,4 +386,3 @@ describe('Projects Component', () => {
     });
   });
 });
-
