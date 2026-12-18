@@ -269,7 +269,7 @@ export default function PerformanceMonitor() {
               <h4 className='text-sm font-medium text-slate-700 dark:text-slate-300'>
                 Web Vitals
               </h4>
-              {webVitals.map(vital => (
+              {webVitals.map(vital => ( 
                 <div
                   key={vital.name}
                   className='flex items-center justify-between'
